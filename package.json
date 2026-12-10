@@ -1,0 +1,20 @@
+{
+  "name": "painel-indicadores-postgres",
+  "version": "1.0.0",
+  "description": "Painel em código: consultas somente leitura no PostgreSQL servidas em uma página HTML única.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "Anderson Machado Morais",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node server.js --demo",
+    "test": "node --test"
+  },
+  "optionalDependencies": {
+    "pg": "^8.13.0"
+  }
+}
